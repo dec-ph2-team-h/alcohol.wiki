@@ -58,6 +58,8 @@ return new class extends Migration
 INFO  Running migrations.
 2022_10_11_154847_add_alcohol_id_to_users_table ...................................................................... 904ms DONE
 `
+### 動作確認
+phpmyadminを開いてusersテーブルにalcohol_idが入っていたらok!!
 
 ## usersテーブルにcupsを追加
 ```
@@ -116,3 +118,12 @@ return new class extends Migration
 INFO  Running migrations.
 2022_10_11_154847_add_cups_to_users_table ...................................................................... 904ms DONE
 `
+### 動作確認
+phpmyadminを開いてusersテーブルにcupsが入っていたらok!!
+
+### カラムの入力
+usersテーブルのalcohol_id とcupsの値を入力しておく
+(NULLと書いてあるところをダブルクリックすると編集できる)
+
+なお, alcohol_idはalcoholsテーブルのidにある数から選んで入力すること
+(alcohol_idはalcoholsテーブルのidと連携しているため)
