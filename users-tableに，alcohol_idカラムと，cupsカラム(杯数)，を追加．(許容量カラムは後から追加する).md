@@ -100,7 +100,7 @@ return new class extends Migration
 ## seederを作って，alcohols tableに必要なデータを一括挿入
 * seederを作成
 
-`./vendor/bin/sail php artisan make:seeder AlcohosSeeder` 
+`./vendor/bin/sail php artisan make:seeder AlcoholsSeeder` 
 
 結果
 
