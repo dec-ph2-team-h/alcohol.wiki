@@ -1,6 +1,6 @@
 6.13のマイグレーションの作成を参考にしている
 
-### usersテーブルにalcohol_idを追加
+## usersテーブルにalcohol_idを追加
 ```
 ./vendor/bin/sail php artisan make:migration add_alcohol_id_to_users_table
 ```
@@ -49,6 +49,15 @@ return new class extends Migration
 };
 
 ```
+### マイグレーション実行
+```
+./vendor/bin/sail php artisan migrate
+```
+### 結果
+`
+INFO  Running migrations.
+2022_10_11_154847_add_alcohol_id_to_users_table ...................................................................... 904ms DONE
+`
 
 ## usersテーブルにcupsを追加
 ```
@@ -98,4 +107,11 @@ return new class extends Migration
 };
 
 ```
-
+### マイグレーション実行
+```
+./vendor/bin/sail php artisan migrate
+```
+### 結果
+`
+INFO  Running migrations.
+2022_10_11_154847_add_cups_to_users_table ...................................................................... 904ms DONE
