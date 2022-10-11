@@ -8,14 +8,6 @@
 `
 Info Created Migration
 `
-## usersテーブルにcupsを追加
-```
-./vendor/bin/sail php artisan make:migration add_cups_to_users_table
-```
-### 結果
-`
-Info Created Migration
-`
 ### 作成したマイグレーションファイルを編集
 ``` 
 // database\migrations\2022_10_11_151218_add_alcohol_id_to_users_table.php
@@ -57,6 +49,16 @@ return new class extends Migration
 };
 
 ```
+
+## usersテーブルにcupsを追加
+```
+./vendor/bin/sail php artisan make:migration add_cups_to_users_table
+```
+### 結果
+`
+Info Created Migration
+`
+### 作成したマイグレーションファイルを編集
 ```
 // database\migrations\2022_10_11_152042_add_cups_to_users_table.php
 
