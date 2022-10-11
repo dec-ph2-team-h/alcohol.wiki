@@ -114,5 +114,6 @@ return new class extends Migration
 
 結果
 
+`INFO factory [~~~~] created successfully`
 
 
