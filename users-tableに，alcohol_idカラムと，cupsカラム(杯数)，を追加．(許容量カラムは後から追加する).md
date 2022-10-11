@@ -115,3 +115,4 @@ return new class extends Migration
 `
 INFO  Running migrations.
 2022_10_11_154847_add_cups_to_users_table ...................................................................... 904ms DONE
+`
